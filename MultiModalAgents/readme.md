@@ -1,45 +1,44 @@
 # MultiModalAgents
 
-This directory presents a focused collection of multimodal AI workflows designed for visual understanding, video analysis, and exercise assessment. The projects collectively examine how language models and vision-capable systems can be integrated to interpret workout footage, summarize movement quality, and generate structured feedback from visual evidence.
+This directory contains multimodal AI workflows and applications for visual understanding, video analysis, and exercise assessment. The projects explore how language models and vision-capable models can interpret visual inputs, reason over video, and produce useful analysis.
+
+## Main projects
+
+These are the two main projects in this folder:
+
+- **[WorkoutAnalyzerAppV3](./WorkoutAnalyzerAppV3/)** — a workout-video analysis application focused on reviewing exercise technique and movement quality.
+- **[Project Nexar](./ProjectNexar/)** — a hybrid edge–cloud, multi-agent dashcam triage system for collision and near-miss anticipation. See the [Project Nexar README](./ProjectNexar/README.md) for its architecture, research findings, benchmark results, and setup instructions.
 
 ## Included components
 
 - `01_sequential_multimodal_narrative_generator.ipynb` — a sequential multimodal pipeline for generating narrative descriptions from visual inputs and task-specific prompts.
-- `02_asynchronous_multimodal_portfolio_evaluator.ipynb` — an asynchronous evaluation workflow for assessing multimodal outputs in a portfolio-style analytical setting.
-- `03_Local_Edge_Gym_Form_Analyzer_Ollama.ipynb` — a local edge-oriented gym form analysis workflow built around Ollama, emphasizing privacy-preserving and resource-efficient deployment.
-- `04_Batch_Video_Analysis_ThreadPool.py` — a scalable batch-processing script that analyzes multiple videos in parallel by extracting frames and evaluating them with a multimodal model.
-- `WorkoutAnalyzerApp/` — a Streamlit-based application that allows users to upload a workout video and receive automated feedback on technique and movement quality. Additional implementation details are provided in the app-specific README within this folder.
+- `02_asynchronous_multimodal_portfolio_evaluator.ipynb` — an asynchronous workflow for evaluating multimodal outputs in a portfolio-style analytical setting.
+- `03_Local_Edge_Gym_Form_Analyzer_Ollama.ipynb` — a local, edge-oriented gym form analysis workflow built around Ollama.
+- `04_Batch_Video_Analysis_ThreadPool.py` — a parallel batch-processing script for analyzing videos by extracting and evaluating frames.
+- `WorkoutAnalyzerApp/` and `WorkoutAnalyzerAppV2/` — earlier iterations of the workout analysis application.
+- `ProjectNexar/` — the Project Nexar application, source code, evaluation tools, and technical report.
 
 ## Research and application focus
 
-The workflows in this folder are oriented toward several core use cases:
-
 - Exercise recognition and classification
-- Gym form assessment and biomechanical review
-- Posture, range-of-motion, and movement quality analysis
+- Gym form assessment and movement-quality analysis
+- Posture and range-of-motion review
 - Multimodal reasoning over sequential visual frames
-- Local deployment of vision-language pipelines for practical experimentation
+- Dashcam video triage for collision and near-miss anticipation
+- Local and hybrid edge–cloud deployment of vision-language pipelines
 
-## Typical workflow
+## Typical video-analysis workflow
 
-1. Load one or more workout videos from a local directory.
-2. Extract representative frames or keyframes from each video.
-3. Convert visual data into a format suitable for multimodal inference.
-4. Invoke a vision-capable model to reason over the extracted frames.
-5. Generate structured assessments, recommendations, and summaries for each video or batch.
+1. Load a video or set of videos.
+2. Extract representative frames or keyframes.
+3. Prepare the visual data for multimodal inference.
+4. Use a vision-capable model to reason over the frames.
+5. Generate structured assessments, recommendations, or summaries.
 
 ## Technical requirements
 
-These examples are designed for local execution and typically depend on:
-
-- Python
-- OpenCV
-- LangChain
-- Ollama
-- A vision-capable local model compatible with multimodal inference
+Requirements vary by project. The examples in this directory may use Python, OpenCV, LangChain, Ollama, Streamlit, and a vision-capable model. Refer to each project's README or setup instructions for its specific dependencies and configuration.
 
 ## Notes
 
-The scripts in this directory are intended as practical research and prototyping tools for multimodal video analytics in fitness and exercise contexts. They demonstrate how local AI systems can support detailed visual interpretation without requiring a fully cloud-based deployment pipeline.
-
-The `WorkoutAnalyzerApp` extends this work into a user-facing interface, enabling interactive video upload and feedback generation in a streamlined application environment.
+The notebooks and scripts are practical research and prototyping tools for multimodal video analytics. The workout analyzer projects extend this work into a user-facing fitness application, while Project Nexar applies multimodal and multi-agent reasoning to dashcam video triage.
