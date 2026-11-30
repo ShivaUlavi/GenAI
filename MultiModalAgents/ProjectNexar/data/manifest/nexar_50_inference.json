@@ -1,0 +1,402 @@
+{
+  "01024": {
+    "clip_id": "01024",
+    "video_path": "data\\raw_videos\\01024.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1209,
+    "duration_s": 40.3
+  },
+  "01062": {
+    "clip_id": "01062",
+    "video_path": "data\\raw_videos\\01062.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1215,
+    "duration_s": 40.5
+  },
+  "00900": {
+    "clip_id": "00900",
+    "video_path": "data\\raw_videos\\00900.mp4",
+    "downloaded": true,
+    "fps": 30.5,
+    "num_frames": 1231,
+    "duration_s": 40.36
+  },
+  "01116": {
+    "clip_id": "01116",
+    "video_path": "data\\raw_videos\\01116.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1175,
+    "duration_s": 39.17
+  },
+  "00217": {
+    "clip_id": "00217",
+    "video_path": "data\\raw_videos\\00217.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1206,
+    "duration_s": 40.2
+  },
+  "01182": {
+    "clip_id": "01182",
+    "video_path": "data\\raw_videos\\01182.mp4",
+    "downloaded": true,
+    "fps": 30.6,
+    "num_frames": 1228,
+    "duration_s": 40.13
+  },
+  "00971": {
+    "clip_id": "00971",
+    "video_path": "data\\raw_videos\\00971.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1210,
+    "duration_s": 40.33
+  },
+  "01878": {
+    "clip_id": "01878",
+    "video_path": "data\\raw_videos\\01878.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 570,
+    "duration_s": 19.0
+  },
+  "00929": {
+    "clip_id": "00929",
+    "video_path": "data\\raw_videos\\00929.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1192,
+    "duration_s": 39.73
+  },
+  "01985": {
+    "clip_id": "01985",
+    "video_path": "data\\raw_videos\\01985.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1201,
+    "duration_s": 40.03
+  },
+  "00742": {
+    "clip_id": "00742",
+    "video_path": "data\\raw_videos\\00742.mp4",
+    "downloaded": true,
+    "fps": 29.8,
+    "num_frames": 1193,
+    "duration_s": 40.03
+  },
+  "01711": {
+    "clip_id": "01711",
+    "video_path": "data\\raw_videos\\01711.mp4",
+    "downloaded": true,
+    "fps": 29.9,
+    "num_frames": 1203,
+    "duration_s": 40.23
+  },
+  "00584": {
+    "clip_id": "00584",
+    "video_path": "data\\raw_videos\\00584.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1265,
+    "duration_s": 42.17
+  },
+  "01533": {
+    "clip_id": "01533",
+    "video_path": "data\\raw_videos\\01533.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1204,
+    "duration_s": 40.13
+  },
+  "00905": {
+    "clip_id": "00905",
+    "video_path": "data\\raw_videos\\00905.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 540,
+    "duration_s": 18.0
+  },
+  "01144": {
+    "clip_id": "01144",
+    "video_path": "data\\raw_videos\\01144.mp4",
+    "downloaded": true,
+    "fps": 29.7,
+    "num_frames": 1205,
+    "duration_s": 40.57
+  },
+  "00447": {
+    "clip_id": "00447",
+    "video_path": "data\\raw_videos\\00447.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 570,
+    "duration_s": 19.0
+  },
+  "01691": {
+    "clip_id": "01691",
+    "video_path": "data\\raw_videos\\01691.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 540,
+    "duration_s": 18.0
+  },
+  "00147": {
+    "clip_id": "00147",
+    "video_path": "data\\raw_videos\\00147.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1322,
+    "duration_s": 44.07
+  },
+  "01210": {
+    "clip_id": "01210",
+    "video_path": "data\\raw_videos\\01210.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 540,
+    "duration_s": 18.0
+  },
+  "01000": {
+    "clip_id": "01000",
+    "video_path": "data\\raw_videos\\01000.mp4",
+    "downloaded": true,
+    "fps": 30.6,
+    "num_frames": 1171,
+    "duration_s": 38.27
+  },
+  "01540": {
+    "clip_id": "01540",
+    "video_path": "data\\raw_videos\\01540.mp4",
+    "downloaded": true,
+    "fps": 30.6,
+    "num_frames": 1239,
+    "duration_s": 40.49
+  },
+  "00976": {
+    "clip_id": "00976",
+    "video_path": "data\\raw_videos\\00976.mp4",
+    "downloaded": true,
+    "fps": 29.9,
+    "num_frames": 1206,
+    "duration_s": 40.33
+  },
+  "01725": {
+    "clip_id": "01725",
+    "video_path": "data\\raw_videos\\01725.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1202,
+    "duration_s": 40.07
+  },
+  "00825": {
+    "clip_id": "00825",
+    "video_path": "data\\raw_videos\\00825.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1202,
+    "duration_s": 40.07
+  },
+  "02050": {
+    "clip_id": "02050",
+    "video_path": "data\\raw_videos\\02050.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 540,
+    "duration_s": 18.0
+  },
+  "00877": {
+    "clip_id": "00877",
+    "video_path": "data\\raw_videos\\00877.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1217,
+    "duration_s": 40.57
+  },
+  "01213": {
+    "clip_id": "01213",
+    "video_path": "data\\raw_videos\\01213.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 540,
+    "duration_s": 18.0
+  },
+  "00533": {
+    "clip_id": "00533",
+    "video_path": "data\\raw_videos\\00533.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1201,
+    "duration_s": 40.03
+  },
+  "02006": {
+    "clip_id": "02006",
+    "video_path": "data\\raw_videos\\02006.mp4",
+    "downloaded": true,
+    "fps": 30.6,
+    "num_frames": 1236,
+    "duration_s": 40.39
+  },
+  "00937": {
+    "clip_id": "00937",
+    "video_path": "data\\raw_videos\\00937.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1228,
+    "duration_s": 40.93
+  },
+  "01525": {
+    "clip_id": "01525",
+    "video_path": "data\\raw_videos\\01525.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1205,
+    "duration_s": 40.17
+  },
+  "00557": {
+    "clip_id": "00557",
+    "video_path": "data\\raw_videos\\00557.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1203,
+    "duration_s": 40.1
+  },
+  "01968": {
+    "clip_id": "01968",
+    "video_path": "data\\raw_videos\\01968.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 540,
+    "duration_s": 18.0
+  },
+  "00469": {
+    "clip_id": "00469",
+    "video_path": "data\\raw_videos\\00469.mp4",
+    "downloaded": true,
+    "fps": 28.5,
+    "num_frames": 1124,
+    "duration_s": 39.44
+  },
+  "01928": {
+    "clip_id": "01928",
+    "video_path": "data\\raw_videos\\01928.mp4",
+    "downloaded": true,
+    "fps": 29.3,
+    "num_frames": 1179,
+    "duration_s": 40.24
+  },
+  "00501": {
+    "clip_id": "00501",
+    "video_path": "data\\raw_videos\\00501.mp4",
+    "downloaded": true,
+    "fps": 30.6,
+    "num_frames": 1222,
+    "duration_s": 39.93
+  },
+  "02049": {
+    "clip_id": "02049",
+    "video_path": "data\\raw_videos\\02049.mp4",
+    "downloaded": true,
+    "fps": 23.6,
+    "num_frames": 931,
+    "duration_s": 39.45
+  },
+  "00588": {
+    "clip_id": "00588",
+    "video_path": "data\\raw_videos\\00588.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1205,
+    "duration_s": 40.17
+  },
+  "01663": {
+    "clip_id": "01663",
+    "video_path": "data\\raw_videos\\01663.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1218,
+    "duration_s": 40.6
+  },
+  "00823": {
+    "clip_id": "00823",
+    "video_path": "data\\raw_videos\\00823.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1218,
+    "duration_s": 40.6
+  },
+  "01772": {
+    "clip_id": "01772",
+    "video_path": "data\\raw_videos\\01772.mp4",
+    "downloaded": true,
+    "fps": 30.5,
+    "num_frames": 1227,
+    "duration_s": 40.23
+  },
+  "00108": {
+    "clip_id": "00108",
+    "video_path": "data\\raw_videos\\00108.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1208,
+    "duration_s": 40.27
+  },
+  "01453": {
+    "clip_id": "01453",
+    "video_path": "data\\raw_videos\\01453.mp4",
+    "downloaded": true,
+    "fps": 30.5,
+    "num_frames": 1210,
+    "duration_s": 39.67
+  },
+  "00473": {
+    "clip_id": "00473",
+    "video_path": "data\\raw_videos\\00473.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1281,
+    "duration_s": 42.7
+  },
+  "01301": {
+    "clip_id": "01301",
+    "video_path": "data\\raw_videos\\01301.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 570,
+    "duration_s": 19.0
+  },
+  "00528": {
+    "clip_id": "00528",
+    "video_path": "data\\raw_videos\\00528.mp4",
+    "downloaded": true,
+    "fps": 30.0,
+    "num_frames": 1800,
+    "duration_s": 60.0
+  },
+  "01889": {
+    "clip_id": "01889",
+    "video_path": "data\\raw_videos\\01889.mp4",
+    "downloaded": true,
+    "fps": 30.6,
+    "num_frames": 1225,
+    "duration_s": 40.03
+  },
+  "00331": {
+    "clip_id": "00331",
+    "video_path": "data\\raw_videos\\00331.mp4",
+    "downloaded": true,
+    "fps": 30.5,
+    "num_frames": 1227,
+    "duration_s": 40.23
+  },
+  "01765": {
+    "clip_id": "01765",
+    "video_path": "data\\raw_videos\\01765.mp4",
+    "downloaded": true,
+    "fps": 29.2,
+    "num_frames": 1188,
+    "duration_s": 40.68
+  }
+}

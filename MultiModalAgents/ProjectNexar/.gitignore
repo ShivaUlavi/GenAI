@@ -1,0 +1,15 @@
+# Raw dashcam videos & local cache (reproducible via nexar_sampler.py)
+data/raw_videos/
+data/workspace_cache/
+
+# Model weights (auto-downloaded by Ultralytics)
+*.pt
+
+# Python & Jupyter clutter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets & environment files
+.env
+*.env

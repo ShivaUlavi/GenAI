@@ -1,0 +1,502 @@
+{
+  "01024": {
+    "clip_id": "01024",
+    "repo_path": "train/positive/01024.mp4",
+    "label": 1,
+    "time_of_alert": 17.633,
+    "time_of_event": 20.667,
+    "light_conditions": "Bright",
+    "weather": "Clear",
+    "scene": "Highway"
+  },
+  "01062": {
+    "clip_id": "01062",
+    "repo_path": "train/negative/01062.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Bright",
+    "weather": "Clear",
+    "scene": "Highway"
+  },
+  "00900": {
+    "clip_id": "00900",
+    "repo_path": "train/positive/00900.mp4",
+    "label": 1,
+    "time_of_alert": 17.942,
+    "time_of_event": 21.177,
+    "light_conditions": "Bright",
+    "weather": "Clear",
+    "scene": "Sub-urban"
+  },
+  "01116": {
+    "clip_id": "01116",
+    "repo_path": "train/negative/01116.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Bright",
+    "weather": "Clear",
+    "scene": "Urban"
+  },
+  "00217": {
+    "clip_id": "00217",
+    "repo_path": "train/positive/00217.mp4",
+    "label": 1,
+    "time_of_alert": 18.967,
+    "time_of_event": 19.9,
+    "light_conditions": "Bright",
+    "weather": "Clear",
+    "scene": "Urban"
+  },
+  "01182": {
+    "clip_id": "01182",
+    "repo_path": "train/negative/01182.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Highway"
+  },
+  "00971": {
+    "clip_id": "00971",
+    "repo_path": "train/positive/00971.mp4",
+    "label": 1,
+    "time_of_alert": 18.2,
+    "time_of_event": 20.533,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Highway"
+  },
+  "01878": {
+    "clip_id": "01878",
+    "repo_path": "train/negative/01878.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Rural"
+  },
+  "00929": {
+    "clip_id": "00929",
+    "repo_path": "train/positive/00929.mp4",
+    "label": 1,
+    "time_of_alert": 16.033,
+    "time_of_event": 18.467,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Sub-urban"
+  },
+  "01985": {
+    "clip_id": "01985",
+    "repo_path": "train/negative/01985.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Sub-urban"
+  },
+  "00742": {
+    "clip_id": "00742",
+    "repo_path": "train/positive/00742.mp4",
+    "label": 1,
+    "time_of_alert": 19.431,
+    "time_of_event": 20.168,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Urban"
+  },
+  "01711": {
+    "clip_id": "01711",
+    "repo_path": "train/negative/01711.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Urban"
+  },
+  "00584": {
+    "clip_id": "00584",
+    "repo_path": "train/positive/00584.mp4",
+    "label": 1,
+    "time_of_alert": 15.767,
+    "time_of_event": 20.233,
+    "light_conditions": "Normal",
+    "weather": "Cloudy",
+    "scene": "Highway"
+  },
+  "01533": {
+    "clip_id": "01533",
+    "repo_path": "train/negative/01533.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Highway"
+  },
+  "00905": {
+    "clip_id": "00905",
+    "repo_path": "train/positive/00905.mp4",
+    "label": 1,
+    "time_of_alert": 8.859,
+    "time_of_event": 10.657,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Industrial"
+  },
+  "01144": {
+    "clip_id": "01144",
+    "repo_path": "train/negative/01144.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Industrial"
+  },
+  "00447": {
+    "clip_id": "00447",
+    "repo_path": "train/positive/00447.mp4",
+    "label": 1,
+    "time_of_alert": 8.929,
+    "time_of_event": 10.195,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Nature"
+  },
+  "01691": {
+    "clip_id": "01691",
+    "repo_path": "train/negative/01691.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Other"
+  },
+  "00147": {
+    "clip_id": "00147",
+    "repo_path": "train/positive/00147.mp4",
+    "label": 1,
+    "time_of_alert": 18.367,
+    "time_of_event": 19.517,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Other"
+  },
+  "01210": {
+    "clip_id": "01210",
+    "repo_path": "train/negative/01210.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Normal",
+    "weather": "Cloudy",
+    "scene": "Rural"
+  },
+  "01000": {
+    "clip_id": "01000",
+    "repo_path": "train/positive/01000.mp4",
+    "label": 1,
+    "time_of_alert": 17.152,
+    "time_of_event": 17.937,
+    "light_conditions": "Normal",
+    "weather": "Cloudy",
+    "scene": "Rural"
+  },
+  "01540": {
+    "clip_id": "01540",
+    "repo_path": "train/negative/01540.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Sub-urban"
+  },
+  "00976": {
+    "clip_id": "00976",
+    "repo_path": "train/positive/00976.mp4",
+    "label": 1,
+    "time_of_alert": 18.352,
+    "time_of_event": 19.887,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Sub-urban"
+  },
+  "01725": {
+    "clip_id": "01725",
+    "repo_path": "train/negative/01725.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Urban"
+  },
+  "00825": {
+    "clip_id": "00825",
+    "repo_path": "train/positive/00825.mp4",
+    "label": 1,
+    "time_of_alert": 17.667,
+    "time_of_event": 19.2,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Urban"
+  },
+  "02050": {
+    "clip_id": "02050",
+    "repo_path": "train/negative/02050.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Twilight",
+    "weather": "Clear",
+    "scene": "Highway"
+  },
+  "00877": {
+    "clip_id": "00877",
+    "repo_path": "train/positive/00877.mp4",
+    "label": 1,
+    "time_of_alert": 18.6,
+    "time_of_event": 20.167,
+    "light_conditions": "Twilight",
+    "weather": "Clear",
+    "scene": "Highway"
+  },
+  "01213": {
+    "clip_id": "01213",
+    "repo_path": "train/negative/01213.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Twilight",
+    "weather": "Clear",
+    "scene": "Industrial"
+  },
+  "00533": {
+    "clip_id": "00533",
+    "repo_path": "train/positive/00533.mp4",
+    "label": 1,
+    "time_of_alert": 17.267,
+    "time_of_event": 19.767,
+    "light_conditions": "Twilight",
+    "weather": "Clear",
+    "scene": "Other"
+  },
+  "02006": {
+    "clip_id": "02006",
+    "repo_path": "train/negative/02006.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Twilight",
+    "weather": "Clear",
+    "scene": "Sub-urban"
+  },
+  "00937": {
+    "clip_id": "00937",
+    "repo_path": "train/positive/00937.mp4",
+    "label": 1,
+    "time_of_alert": 18.3,
+    "time_of_event": 20.167,
+    "light_conditions": "Twilight",
+    "weather": "Clear",
+    "scene": "Sub-urban"
+  },
+  "01525": {
+    "clip_id": "01525",
+    "repo_path": "train/negative/01525.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Twilight",
+    "weather": "Cloudy",
+    "scene": "Urban"
+  },
+  "00557": {
+    "clip_id": "00557",
+    "repo_path": "train/positive/00557.mp4",
+    "label": 1,
+    "time_of_alert": 19.133,
+    "time_of_event": 20.533,
+    "light_conditions": "Twilight",
+    "weather": "Clear",
+    "scene": "Urban"
+  },
+  "01968": {
+    "clip_id": "01968",
+    "repo_path": "train/negative/01968.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Bright",
+    "weather": "Clear",
+    "scene": "Highway"
+  },
+  "00469": {
+    "clip_id": "00469",
+    "repo_path": "train/positive/00469.mp4",
+    "label": 1,
+    "time_of_alert": 17.471,
+    "time_of_event": 18.489,
+    "light_conditions": "Bright",
+    "weather": "Clear",
+    "scene": "Highway"
+  },
+  "01928": {
+    "clip_id": "01928",
+    "repo_path": "train/negative/01928.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Highway"
+  },
+  "00501": {
+    "clip_id": "00501",
+    "repo_path": "train/positive/00501.mp4",
+    "label": 1,
+    "time_of_alert": 18.077,
+    "time_of_event": 20.296,
+    "light_conditions": "Bright",
+    "weather": "Clear",
+    "scene": "Urban"
+  },
+  "02049": {
+    "clip_id": "02049",
+    "repo_path": "train/negative/02049.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Sub-urban"
+  },
+  "00588": {
+    "clip_id": "00588",
+    "repo_path": "train/positive/00588.mp4",
+    "label": 1,
+    "time_of_alert": 17.5,
+    "time_of_event": 19.3,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Highway"
+  },
+  "01663": {
+    "clip_id": "01663",
+    "repo_path": "train/negative/01663.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Urban"
+  },
+  "00823": {
+    "clip_id": "00823",
+    "repo_path": "train/positive/00823.mp4",
+    "label": 1,
+    "time_of_alert": 34.9,
+    "time_of_event": 36.4,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Sub-urban"
+  },
+  "01772": {
+    "clip_id": "01772",
+    "repo_path": "train/negative/01772.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Normal",
+    "weather": "Cloudy",
+    "scene": "Highway"
+  },
+  "00108": {
+    "clip_id": "00108",
+    "repo_path": "train/positive/00108.mp4",
+    "label": 1,
+    "time_of_alert": 18.233,
+    "time_of_event": 19.3,
+    "light_conditions": "Dark",
+    "weather": "Clear",
+    "scene": "Urban"
+  },
+  "01453": {
+    "clip_id": "01453",
+    "repo_path": "train/negative/01453.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Normal",
+    "weather": "Cloudy",
+    "scene": "Industrial"
+  },
+  "00473": {
+    "clip_id": "00473",
+    "repo_path": "train/positive/00473.mp4",
+    "label": 1,
+    "time_of_alert": 18.6,
+    "time_of_event": 21.067,
+    "light_conditions": "Normal",
+    "weather": "Rain",
+    "scene": "Highway"
+  },
+  "01301": {
+    "clip_id": "01301",
+    "repo_path": "train/negative/01301.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Other"
+  },
+  "00528": {
+    "clip_id": "00528",
+    "repo_path": "train/positive/00528.mp4",
+    "label": 1,
+    "time_of_alert": 55.467,
+    "time_of_event": 56.8,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Industrial"
+  },
+  "01889": {
+    "clip_id": "01889",
+    "repo_path": "train/negative/01889.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Rural"
+  },
+  "00331": {
+    "clip_id": "00331",
+    "repo_path": "train/positive/00331.mp4",
+    "label": 1,
+    "time_of_alert": 18.008,
+    "time_of_event": 19.511,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Other"
+  },
+  "01765": {
+    "clip_id": "01765",
+    "repo_path": "train/negative/01765.mp4",
+    "label": 0,
+    "time_of_alert": null,
+    "time_of_event": null,
+    "light_conditions": "Normal",
+    "weather": "Clear",
+    "scene": "Sub-urban"
+  }
+}
