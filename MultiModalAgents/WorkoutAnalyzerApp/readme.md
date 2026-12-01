@@ -78,6 +78,8 @@ This project is a practical example of combining video processing and multimodal
 
 ## Phase 2: Grounded Spatio-Temporal Perception Pipeline (Work in Progress)
 
+**Phase 2 is located in [`WorkoutAnalyzerAppV2`](../WorkoutAnalyzerAppV2).**
+
 **Motivation:** While Phase 1 demonstrated that a compact local Vision-Language Model (`Bonsai 2B` via Ollama) runs smoothly on constrained hardware (4GB VRAM) for static frames, it exhibits spatial-temporal hallucinations during dynamic compound movements. Phase 2 introduces an explicit upstream perception cascade to ground VLM reasoning with structured spatial and motion priors.
 
 **Current Progress & Roadmap:**
