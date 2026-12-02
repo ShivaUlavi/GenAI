@@ -1,10 +1,20 @@
 # GenAI Portfolio
 
-I build and explore practical generative AI systems that combine language models, retrieval, tools, orchestration, and multimodal reasoning. This repository is my portfolio of experiments, prototypes, and applied demos in agentic AI and LLM workflows.
+I build and explore practical generative AI systems that combine language models, retrieval, tools, orchestration, and multimodal reasoning. This repository is my portfolio of experiments, prototypes, and applied AI projects.
 
 The work here focuses on turning ideas into working systems: from prompt engineering and retrieval pipelines to LangGraph agents, multimodal analysis, and tool-using AI applications.
 
 > Status: Active research and prototyping workspace
+
+## Featured projects
+
+These are two of my key projects, both in [`MultiModalAgents/`](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents):
+
+### [WorkoutAnalyzerAppV2](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents/WorkoutAnalyzerAppV2)
+A local, edge-deployed workout analysis and coaching pipeline designed for a 4 GB VRAM GPU. It combines pose and equipment detection, movement classification, biomechanical analysis, and grounded feedback from a local vision-language model.
+
+### [ProjectNexar](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents/ProjectNexar)
+A hybrid edge–cloud, multi-agent dashcam triage system for collision and near-miss anticipation. A local vision scout identifies potentially important moments, then a LangGraph agent workflow analyzes escalated clips.
 
 ## What I am building
 
@@ -54,6 +64,8 @@ Highlights:
 - Asynchronous multimodal evaluation workflows
 - Workout and form analysis using vision models
 - Local video understanding with Ollama and multimodal pipelines
+- [WorkoutAnalyzerAppV2](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents/WorkoutAnalyzerAppV2) — grounded local workout analysis and biomechanical coaching
+- [ProjectNexar](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents/ProjectNexar) — hybrid edge–cloud dashcam triage with a multi-agent workflow
 
 ### 5. Practical AI engineering
 A large part of the repo is devoted to reliability, experimentation, and improving real-world usability of AI systems.
@@ -70,7 +82,7 @@ Highlights:
 - `LangGraphDemo/` — LangGraph experiments, graph orchestration, and multi-agent demos
 - `RAG/` — retrieval pipelines, retrievers, LLM integration, and app prototypes
 - `Tools/` — tool use, planning, structured outputs, and agent tooling
-- `MultiModalAgents/` — multimodal reasoning, vision workflows, and video analysis
+- [`MultiModalAgents/`](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents) — multimodal reasoning, vision workflows, and video analysis
 - `SoftwareAndDataAnalysisAgents/` — code generation and analytical agent experiments
 - `TestScripts/` — local model validation and provider/API tests
 - `Prompt_templates.ipynb` — prompt-engineering experiments
@@ -95,10 +107,11 @@ Highlights:
 - `Tools/StructuredOutput.ipynb` — schema-based generation patterns
 
 ### Multimodal AI
+- [`MultiModalAgents/WorkoutAnalyzerAppV2/`](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents/WorkoutAnalyzerAppV2) — local workout video analysis with computer vision, biomechanical insights, and grounded coaching
+- [`MultiModalAgents/ProjectNexar/`](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents/ProjectNexar) — edge–cloud multi-agent dashcam collision and near-miss triage
 - `MultiModalAgents/01_sequential_multimodal_narrative_generator.ipynb` — narrative generation from visual input
 - `MultiModalAgents/02_asynchronous_multimodal_portfolio_evaluator.ipynb` — multimodal evaluation workflow
 - `MultiModalAgents/03_Local_Edge_Gym_Form_Analyzer_Ollama.ipynb` — local multimodal form analysis
-- `MultiModalAgents/WorkoutAnalyzerApp/` — video upload and technique feedback app
 
 ### Software and analysis agents
 - `SoftwareAndDataAnalysisAgents/RAG_Code_Generation_with_Validation_Loop.ipynb` — code generation with feedback-based validation
@@ -128,7 +141,7 @@ cd GenAI
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate   # Windows: .venv\Scripts\activate
+source .venv/bin/activate   # Windows: .venv\\Scripts\\activate
 ```
 
 3. Install dependencies
@@ -156,7 +169,7 @@ Keep secrets in local environment variables or a `.env` file and do not commit c
 
 ## My approach
 
-I treat this repo as a live engineering notebook: exploring patterns, testing architectures, and building practical prototypes that sit between research and application. The emphasis is on learning by building, validating assumptions through working examples, and iterating toward more robust AI systems.
+I treat this repo as a live engineering notebook: exploring patterns, testing architectures, and building practical prototypes that sit between research and application. The emphasis is on learning through implementation, validating ideas, and documenting useful engineering lessons.
 
 ## Contact
 
