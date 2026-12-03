@@ -8,13 +8,16 @@ The work here focuses on turning ideas into working systems: from prompt enginee
 
 ## Featured projects
 
-These are two of my key projects, both in [`MultiModalAgents/`](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents):
+These are three of my key projects across multimodal AI and software/data analysis:
 
 ### [WorkoutAnalyzerAppV2](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents/WorkoutAnalyzerAppV2)
-A local, edge-deployed workout analysis and coaching pipeline designed for a 4 GB VRAM GPU. It combines pose and equipment detection, movement classification, biomechanical analysis, and grounded feedback from a local vision-language model.
+A local, edge-deployed workout analysis and coaching pipeline designed for a 4 GB VRAM GPU. It combines pose and equipment detection, movement classification, biomechanical analysis, and grounded multimodal reasoning.
 
 ### [ProjectNexar](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents/ProjectNexar)
-A hybrid edge–cloud, multi-agent dashcam triage system for collision and near-miss anticipation. A local vision scout identifies potentially important moments, then a LangGraph agent workflow analyzes escalated clips.
+A hybrid edge–cloud, multi-agent dashcam triage system for collision and near-miss anticipation. A local vision scout identifies potentially important moments, then a LangGraph agent workflow analyzes visual evidence and produces a grounded verdict.
+
+### [DataScienceAgentV2](https://github.com/ShivaUlavi/GenAI/tree/main/SoftwareAndDataAnalysisAgents/DataScienceAgentV2)
+A human-in-the-loop, LangGraph-powered tabular ML engineering agent with leakage-free data splitting, a hardened Docker execution sandbox, and research benchmarks on energy-aware hybrid LLM routing.
 
 ## What I am building
 
@@ -107,13 +110,14 @@ Highlights:
 - `Tools/StructuredOutput.ipynb` — schema-based generation patterns
 
 ### Multimodal AI
-- [`MultiModalAgents/WorkoutAnalyzerAppV2/`](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents/WorkoutAnalyzerAppV2) — local workout video analysis with computer vision, biomechanical insights, and grounded coaching
+- [`MultiModalAgents/WorkoutAnalyzerAppV2/`](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents/WorkoutAnalyzerAppV2) — local workout video analysis with computer vision, biomechanics, and grounded coaching
 - [`MultiModalAgents/ProjectNexar/`](https://github.com/ShivaUlavi/GenAI/tree/main/MultiModalAgents/ProjectNexar) — edge–cloud multi-agent dashcam collision and near-miss triage
 - `MultiModalAgents/01_sequential_multimodal_narrative_generator.ipynb` — narrative generation from visual input
 - `MultiModalAgents/02_asynchronous_multimodal_portfolio_evaluator.ipynb` — multimodal evaluation workflow
 - `MultiModalAgents/03_Local_Edge_Gym_Form_Analyzer_Ollama.ipynb` — local multimodal form analysis
 
 ### Software and analysis agents
+- [`SoftwareAndDataAnalysisAgents/DataScienceAgentV2/`](https://github.com/ShivaUlavi/GenAI/tree/main/SoftwareAndDataAnalysisAgents/DataScienceAgentV2) — human-in-the-loop tabular ML agent with leakage-free workflows, hardened Docker sandboxing, and energy-aware LLM routing research
 - `SoftwareAndDataAnalysisAgents/RAG_Code_Generation_with_Validation_Loop.ipynb` — code generation with feedback-based validation
 - `SoftwareAndDataAnalysisAgents/python_code_generation.ipynb` — generation patterns for Python tasks
 
@@ -169,7 +173,7 @@ Keep secrets in local environment variables or a `.env` file and do not commit c
 
 ## My approach
 
-I treat this repo as a live engineering notebook: exploring patterns, testing architectures, and building practical prototypes that sit between research and application. The emphasis is on learning through implementation, validating ideas, and documenting useful engineering lessons.
+I treat this repo as a live engineering notebook: exploring patterns, testing architectures, and building practical prototypes that sit between research and application. The emphasis is on learning through implementation, careful evaluation, and transparent documentation.
 
 ## Contact
 
