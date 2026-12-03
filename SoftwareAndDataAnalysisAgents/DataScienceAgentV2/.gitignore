@@ -12,7 +12,7 @@ __pycache__/
 data/splits/
 models/*.pkl
 models/*.pt
-plots/
+/plots/
 results/v2_*.json
 results/emissions*.csv
 
