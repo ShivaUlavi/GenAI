@@ -1,6 +1,13 @@
 # DataScienceAgent
 
-This project provides a structured workflow for data science and machine learning experimentation. It is designed to support a practical and extensible pipeline for data ingestion, analysis, modeling, and insight generation.
+> [!IMPORTANT]
+> This version is superseded. Please use the updated **[DataScienceAgentV2](../DataScienceAgentV2)** project instead.
+
+This project provides a structured workflow for data science and machine learning experimentation. It is designed to support a practical and extensible pipeline for data ingestion, analysis, model training, evaluation, and reporting.
+
+## Updated Project
+
+The current and actively maintained version is available in the **[DataScienceAgentV2](../DataScienceAgentV2)** folder.
 
 ## Purpose
 
