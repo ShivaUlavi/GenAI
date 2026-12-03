@@ -1,6 +1,13 @@
 # Workout Analyzer App
 
-A lightweight multimodal AI application for analyzing workout form from short exercise videos. The app extracts representative frames from a user-uploaded video, passes them to a vision-language model, and returns exercise-specific feedback on form, stability, posture, and movement quality.
+> [!IMPORTANT]
+> This version is superseded. Please use the updated **[WorkoutAnalyzerAppV2](../WorkoutAnalyzerAppV2)** project instead.
+
+## Updated Project
+
+The current and actively maintained version is available in the **[WorkoutAnalyzerAppV2](../WorkoutAnalyzerAppV2)** folder.
+
+A lightweight multimodal AI application for analyzing workout form from short exercise videos. The app extracts representative frames from a user-uploaded video, passes them to a vision-language model for exercise identification and form analysis.
 
 ## Overview
 
@@ -15,13 +22,13 @@ This project is designed to help users evaluate gym movement quality without req
 ## Key Components
 
 ### `app.py`
-The Streamlit application provides the user interface for loading a video, selecting sampling parameters, and triggering analysis. It renders the uploaded video, displays extracted keyframes, and shows the model-generated feedback in the main analysis panel.
+The Streamlit application provides the user interface for loading a video, selecting sampling parameters, and triggering analysis. It renders the uploaded video, displays extracted keyframes, and presents the model's assessment.
 
 ### `video_processor.py`
 This module handles frame extraction using OpenCV. It reads the input video, samples frames at defined time intervals, resizes them to a manageable resolution, and stores them temporarily for model inference.
 
 ### `model_handler.py`
-This module loads a vision-language model through `langchain_ollama` and prepares image prompts for inference. Each extracted frame is converted into a base64-encoded image payload and sent alongside a text prompt that instructs the model to analyze form, stability, posture, and range of motion.
+This module loads a vision-language model through `langchain_ollama` and prepares image prompts for inference. Each extracted frame is converted into a base64-encoded image payload and sent alongside the analysis prompt.
 
 ## Tech Stack
 
@@ -76,10 +83,8 @@ streamlit run app.py
 
 This project is a practical example of combining video processing and multimodal AI to create an interactive exercise-analysis tool.
 
-## Phase 2: Grounded Spatio-Temporal Perception Pipeline 
+## Phase 2: Grounded Spatio-Temporal Perception Pipeline
 
 **Phase 2 is located in [`WorkoutAnalyzerAppV2`](../WorkoutAnalyzerAppV2).**
 
-**Motivation:** While Phase 1 demonstrated that a compact local Vision-Language Model (`Bonsai 2B` via Ollama) runs smoothly on constrained hardware (4GB VRAM) for static frames, it exhibits spatial-temporal hallucinations during dynamic compound movements. Phase 2 introduces an explicit upstream perception cascade to ground VLM reasoning with structured spatial and motion priors.
-
-
+**Motivation:** Phase 2 builds a more robust and grounded workout-form analysis pipeline beyond static frame review.
