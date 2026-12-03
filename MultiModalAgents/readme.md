@@ -6,7 +6,7 @@ This directory contains multimodal AI workflows and applications for visual unde
 
 These are the two main projects in this folder:
 
-- **[WorkoutAnalyzerAppV3](./WorkoutAnalyzerAppV3/)** — a workout-video analysis application focused on reviewing exercise technique and movement quality.
+- **[WorkoutAnalyzerAppV2](./WorkoutAnalyzerAppV2/)** — a workout-video analysis application focused on reviewing exercise technique and movement quality.
 - **[Project Nexar](./ProjectNexar/)** — a hybrid edge–cloud, multi-agent dashcam triage system for collision and near-miss anticipation. See the [Project Nexar README](./ProjectNexar/README.md) for its architecture, research findings, benchmark results, and setup instructions.
 
 ## Included components
