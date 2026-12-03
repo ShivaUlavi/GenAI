@@ -1,0 +1,300 @@
+{
+  "timestamp": "20261202_154356",
+  "dataset": "Diabetes_Missing_Data.csv",
+  "end_to_end": {
+    "subprocess": {
+      "thread_id": "v2_Diabetes_Missing_Data_cloud_ast_only_subprocess_20261202_153945",
+      "succeeded": true,
+      "dataset": "Diabetes_Missing_Data.csv",
+      "target_column": "Class",
+      "task_type": "binary_classification",
+      "model_type": "PyTorch Neural Network",
+      "coder_provider": "cloud",
+      "critic_provider": "ast_only",
+      "sandbox_backend": "subprocess",
+      "escalated_to_cloud": false,
+      "retry_count": 0,
+      "ast_catches": 0,
+      "llm_catches": 0,
+      "critic_parse_status": "skipped",
+      "execution_error": null,
+      "train_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\data\\splits\\Diabetes_Missing_Data_train.csv",
+      "test_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\data\\splits\\Diabetes_Missing_Data_test.csv",
+      "imputation_strategy": "KNN",
+      "encoding_strategy": "None",
+      "scaling_strategy": "StandardScaler",
+      "tuning_strategy": "GridSearchCV",
+      "saved_model_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\models\\Diabetes_Missing_Data_pytorch_neural_network.pt",
+      "exported_script_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\models\\Diabetes_Missing_Data_pytorch_neural_network_train.py",
+      "model_metrics": "Best Hyperparameters: learning_rate=0.001, hidden_dim=64\nTest Accuracy: 0.7403\nTest F1: 0.6296\nTest ROC-AUC: 0.8204",
+      "telemetry": {
+        "workload_wall_seconds": 105.994,
+        "tracker_overhead_seconds": 3.08,
+        "stage_seconds": {
+          "eda_and_split": 1.146,
+          "codegen": 85.919,
+          "critic_ast": 0.014,
+          "execution": 17.614
+        },
+        "tokens": {
+          "local_input": 0,
+          "local_output": 0,
+          "local_total": 0,
+          "cloud_input": 1141,
+          "cloud_output": 3053,
+          "cloud_total": 4194,
+          "grand_total": 4194
+        },
+        "local_hardware_energy": {
+          "tracker": "codecarbon_offline",
+          "cpu_ram_measured_wh": 0.59339,
+          "cpu_joules_emi": 1077.5,
+          "ram_joules_model": 1058.72,
+          "gpu_joules_nvml": null,
+          "codecarbon_reported_total_joules": 2136.21,
+          "cpu_avg_watts": 10.19,
+          "gpu_avg_watts_nvml": null,
+          "emissions_g_co2eq_cpu_ram": 0.39765
+        },
+        "gpu_telemetry": {
+          "gpu_detected": true,
+          "gpu_name": "NVIDIA GeForce GTX 1050 Ti",
+          "gpu_power_sensor_supported": false,
+          "gpu_avg_util_pct": 0.37,
+          "gpu_peak_util_pct": 7.0,
+          "gpu_avg_mem_util_pct": 0.0,
+          "util_samples": 195,
+          "gpu_estimated_avg_watts_tdp_model": 5.26,
+          "gpu_estimated_joules_tdp_model": 557.75,
+          "gpu_estimated_wh_tdp_model": 0.15493,
+          "gpu_tdp_model_note": "Estimated (NVML wattage unsupported on NVIDIA GeForce GTX 1050 Ti): idle=5.0W + util% * (75.0W - 5.0W)"
+        },
+        "cloud_api_estimated_energy": {
+          "low_wh": 0.45795,
+          "mid_wh": 1.06855,
+          "high_wh": 2.28975,
+          "mid_joules": 3846.78
+        },
+        "llm_call_count": 1,
+        "llm_calls": [
+          {
+            "role": "coder",
+            "provider": "cloud",
+            "model": "google/gemini-3.7-flash",
+            "latency_sec": 85.919,
+            "input_tokens": 1141,
+            "output_tokens": 3053,
+            "total_tokens": 5959,
+            "cloud_est_wh": {
+              "low_wh": 0.45795,
+              "mid_wh": 1.06855,
+              "high_wh": 2.28975
+            }
+          }
+        ]
+      }
+    },
+    "docker": {
+      "thread_id": "v2_Diabetes_Missing_Data_cloud_ast_only_docker_20261202_154134",
+      "succeeded": true,
+      "dataset": "Diabetes_Missing_Data.csv",
+      "target_column": "Class",
+      "task_type": "binary_classification",
+      "model_type": "PyTorch Neural Network",
+      "coder_provider": "cloud",
+      "critic_provider": "ast_only",
+      "sandbox_backend": "docker",
+      "escalated_to_cloud": false,
+      "retry_count": 0,
+      "ast_catches": 0,
+      "llm_catches": 0,
+      "critic_parse_status": "skipped",
+      "execution_error": null,
+      "train_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\data\\splits\\Diabetes_Missing_Data_train.csv",
+      "test_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\data\\splits\\Diabetes_Missing_Data_test.csv",
+      "imputation_strategy": "KNN",
+      "encoding_strategy": "None",
+      "scaling_strategy": "StandardScaler",
+      "tuning_strategy": "GridSearchCV",
+      "saved_model_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\models\\Diabetes_Missing_Data_pytorch_neural_network.pt",
+      "exported_script_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\models\\Diabetes_Missing_Data_pytorch_neural_network_train.py",
+      "model_metrics": "Best Hyperparameters: learning_rate=0.001, hidden_dim=64\nTest Accuracy: 0.7078\nTest F1: 0.5714\nTest ROC-AUC: 0.8178",
+      "telemetry": {
+        "workload_wall_seconds": 106.923,
+        "tracker_overhead_seconds": 1.549,
+        "stage_seconds": {
+          "eda_and_split": 1.193,
+          "codegen": 86.184,
+          "critic_ast": 0.006,
+          "execution": 19.508
+        },
+        "tokens": {
+          "local_input": 0,
+          "local_output": 0,
+          "local_total": 0,
+          "cloud_input": 1141,
+          "cloud_output": 2574,
+          "cloud_total": 3715,
+          "grand_total": 3715
+        },
+        "local_hardware_energy": {
+          "tracker": "codecarbon_offline",
+          "cpu_ram_measured_wh": 0.59784,
+          "cpu_joules_emi": 1084.59,
+          "ram_joules_model": 1067.63,
+          "gpu_joules_nvml": null,
+          "codecarbon_reported_total_joules": 2152.22,
+          "cpu_avg_watts": 10.47,
+          "gpu_avg_watts_nvml": null,
+          "emissions_g_co2eq_cpu_ram": 0.40063
+        },
+        "gpu_telemetry": {
+          "gpu_detected": true,
+          "gpu_name": "NVIDIA GeForce GTX 1050 Ti",
+          "gpu_power_sensor_supported": false,
+          "gpu_avg_util_pct": 0.08,
+          "gpu_peak_util_pct": 7.0,
+          "gpu_avg_mem_util_pct": 0.01,
+          "util_samples": 189,
+          "gpu_estimated_avg_watts_tdp_model": 5.06,
+          "gpu_estimated_joules_tdp_model": 540.56,
+          "gpu_estimated_wh_tdp_model": 0.15015,
+          "gpu_tdp_model_note": "Estimated (NVML wattage unsupported on NVIDIA GeForce GTX 1050 Ti): idle=5.0W + util% * (75.0W - 5.0W)"
+        },
+        "cloud_api_estimated_energy": {
+          "low_wh": 0.3861,
+          "mid_wh": 0.9009,
+          "high_wh": 1.9305,
+          "mid_joules": 3243.24
+        },
+        "llm_call_count": 1,
+        "llm_calls": [
+          {
+            "role": "coder",
+            "provider": "cloud",
+            "model": "google/gemini-3.7-flash",
+            "latency_sec": 86.184,
+            "input_tokens": 1141,
+            "output_tokens": 2574,
+            "total_tokens": 5809,
+            "cloud_est_wh": {
+              "low_wh": 0.3861,
+              "mid_wh": 0.9009,
+              "high_wh": 1.9305
+            }
+          }
+        ]
+      }
+    }
+  },
+  "controlled_same_script": {
+    "subprocess": {
+      "success": true,
+      "duration_sec": 21.522,
+      "stdout": "Best Hyperparameters: learning_rate=0.001, hidden_dim=64\nTest Accuracy: 0.7078\nTest F1: 0.5631\nTest ROC-AUC: 0.8106",
+      "stderr": "",
+      "telemetry": {
+        "workload_wall_seconds": 21.523,
+        "tracker_overhead_seconds": 1.651,
+        "stage_seconds": {
+          "execution": 21.523
+        },
+        "tokens": {
+          "local_input": 0,
+          "local_output": 0,
+          "local_total": 0,
+          "cloud_input": 0,
+          "cloud_output": 0,
+          "cloud_total": 0,
+          "grand_total": 0
+        },
+        "local_hardware_energy": {
+          "tracker": "codecarbon_offline",
+          "cpu_ram_measured_wh": 0.17874,
+          "cpu_joules_emi": 428.42,
+          "ram_joules_model": 215.05,
+          "gpu_joules_nvml": null,
+          "codecarbon_reported_total_joules": 643.47,
+          "cpu_avg_watts": 20.15,
+          "gpu_avg_watts_nvml": null,
+          "emissions_g_co2eq_cpu_ram": 0.11978
+        },
+        "gpu_telemetry": {
+          "gpu_detected": true,
+          "gpu_name": "NVIDIA GeForce GTX 1050 Ti",
+          "gpu_power_sensor_supported": false,
+          "gpu_avg_util_pct": 1.16,
+          "gpu_peak_util_pct": 9.0,
+          "gpu_avg_mem_util_pct": 0.0,
+          "util_samples": 44,
+          "gpu_estimated_avg_watts_tdp_model": 5.81,
+          "gpu_estimated_joules_tdp_model": 125.08,
+          "gpu_estimated_wh_tdp_model": 0.03474,
+          "gpu_tdp_model_note": "Estimated (NVML wattage unsupported on NVIDIA GeForce GTX 1050 Ti): idle=5.0W + util% * (75.0W - 5.0W)"
+        },
+        "cloud_api_estimated_energy": {
+          "low_wh": 0,
+          "mid_wh": 0,
+          "high_wh": 0,
+          "mid_joules": 0.0
+        },
+        "llm_call_count": 0,
+        "llm_calls": []
+      }
+    },
+    "docker": {
+      "success": true,
+      "duration_sec": 8.448,
+      "stdout": "Best Hyperparameters: learning_rate=0.001, hidden_dim=64\nTest Accuracy: 0.7143\nTest F1: 0.5600\nTest ROC-AUC: 0.8133",
+      "stderr": "",
+      "telemetry": {
+        "workload_wall_seconds": 8.453,
+        "tracker_overhead_seconds": 1.492,
+        "stage_seconds": {
+          "execution": 8.453
+        },
+        "tokens": {
+          "local_input": 0,
+          "local_output": 0,
+          "local_total": 0,
+          "cloud_input": 0,
+          "cloud_output": 0,
+          "cloud_total": 0,
+          "grand_total": 0
+        },
+        "local_hardware_energy": {
+          "tracker": "codecarbon_offline",
+          "cpu_ram_measured_wh": 0.07802,
+          "cpu_joules_emi": 196.44,
+          "ram_joules_model": 84.44,
+          "gpu_joules_nvml": null,
+          "codecarbon_reported_total_joules": 280.89,
+          "cpu_avg_watts": 25.26,
+          "gpu_avg_watts_nvml": null,
+          "emissions_g_co2eq_cpu_ram": 0.05229
+        },
+        "gpu_telemetry": {
+          "gpu_detected": true,
+          "gpu_name": "NVIDIA GeForce GTX 1050 Ti",
+          "gpu_power_sensor_supported": false,
+          "gpu_avg_util_pct": 0.0,
+          "gpu_peak_util_pct": 0.0,
+          "gpu_avg_mem_util_pct": 0.0,
+          "util_samples": 18,
+          "gpu_estimated_avg_watts_tdp_model": 5.0,
+          "gpu_estimated_joules_tdp_model": 42.27,
+          "gpu_estimated_wh_tdp_model": 0.01174,
+          "gpu_tdp_model_note": "Estimated (NVML wattage unsupported on NVIDIA GeForce GTX 1050 Ti): idle=5.0W + util% * (75.0W - 5.0W)"
+        },
+        "cloud_api_estimated_energy": {
+          "low_wh": 0,
+          "mid_wh": 0,
+          "high_wh": 0,
+          "mid_joules": 0.0
+        },
+        "llm_call_count": 0,
+        "llm_calls": []
+      }
+    }
+  }
+}

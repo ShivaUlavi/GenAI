@@ -1,0 +1,300 @@
+{
+  "timestamp": "20261202_160627",
+  "dataset": "california_housing.csv",
+  "end_to_end": {
+    "subprocess": {
+      "thread_id": "v2_california_housing_cloud_ast_only_subprocess_20261202_155900",
+      "succeeded": true,
+      "dataset": "california_housing.csv",
+      "target_column": "MedHouseVal",
+      "task_type": "regression",
+      "model_type": "Gradient Boosting",
+      "coder_provider": "cloud",
+      "critic_provider": "ast_only",
+      "sandbox_backend": "subprocess",
+      "escalated_to_cloud": false,
+      "retry_count": 0,
+      "ast_catches": 0,
+      "llm_catches": 0,
+      "critic_parse_status": "skipped",
+      "execution_error": null,
+      "train_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\data\\splits\\california_housing_train.csv",
+      "test_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\data\\splits\\california_housing_test.csv",
+      "imputation_strategy": "None",
+      "encoding_strategy": "None",
+      "scaling_strategy": "StandardScaler",
+      "tuning_strategy": "RandomizedSearchCV",
+      "saved_model_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\models\\california_housing_gradient_boosting.pkl",
+      "exported_script_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\models\\california_housing_gradient_boosting_train.py",
+      "model_metrics": "Best Parameters: {'model__n_estimators': 150, 'model__max_depth': 5, 'model__learning_rate': 0.05}\nTest RMSE: 0.5045\nTest MAE: 0.3404\nTest R2: 0.8058\nModel pipeline successfully saved to: C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\models\\california_housing_gradient_boosting.pkl",
+      "telemetry": {
+        "workload_wall_seconds": 108.796,
+        "tracker_overhead_seconds": 3.34,
+        "stage_seconds": {
+          "eda_and_split": 2.183,
+          "codegen": 22.692,
+          "critic_ast": 0.005,
+          "execution": 81.992
+        },
+        "tokens": {
+          "local_input": 0,
+          "local_output": 0,
+          "local_total": 0,
+          "cloud_input": 1149,
+          "cloud_output": 1223,
+          "cloud_total": 2372,
+          "grand_total": 2372
+        },
+        "local_hardware_energy": {
+          "tracker": "codecarbon_offline",
+          "cpu_ram_measured_wh": 0.9698,
+          "cpu_joules_emi": 2406.46,
+          "ram_joules_model": 1084.83,
+          "gpu_joules_nvml": null,
+          "codecarbon_reported_total_joules": 3491.29,
+          "cpu_avg_watts": 22.36,
+          "gpu_avg_watts_nvml": null,
+          "emissions_g_co2eq_cpu_ram": 0.64989
+        },
+        "gpu_telemetry": {
+          "gpu_detected": true,
+          "gpu_name": "NVIDIA GeForce GTX 1050 Ti",
+          "gpu_power_sensor_supported": false,
+          "gpu_avg_util_pct": 0.07,
+          "gpu_peak_util_pct": 12.0,
+          "gpu_avg_mem_util_pct": 0.02,
+          "util_samples": 215,
+          "gpu_estimated_avg_watts_tdp_model": 5.05,
+          "gpu_estimated_joules_tdp_model": 548.94,
+          "gpu_estimated_wh_tdp_model": 0.15248,
+          "gpu_tdp_model_note": "Estimated (NVML wattage unsupported on NVIDIA GeForce GTX 1050 Ti): idle=5.0W + util% * (75.0W - 5.0W)"
+        },
+        "cloud_api_estimated_energy": {
+          "low_wh": 0.18345,
+          "mid_wh": 0.42805,
+          "high_wh": 0.91725,
+          "mid_joules": 1540.98
+        },
+        "llm_call_count": 1,
+        "llm_calls": [
+          {
+            "role": "coder",
+            "provider": "cloud",
+            "model": "google/gemini-3.7-flash",
+            "latency_sec": 22.692,
+            "input_tokens": 1149,
+            "output_tokens": 1223,
+            "total_tokens": 4290,
+            "cloud_est_wh": {
+              "low_wh": 0.18345,
+              "mid_wh": 0.42805,
+              "high_wh": 0.91725
+            }
+          }
+        ]
+      }
+    },
+    "docker": {
+      "thread_id": "v2_california_housing_cloud_ast_only_docker_20261202_160052",
+      "succeeded": true,
+      "dataset": "california_housing.csv",
+      "target_column": "MedHouseVal",
+      "task_type": "regression",
+      "model_type": "Gradient Boosting",
+      "coder_provider": "cloud",
+      "critic_provider": "ast_only",
+      "sandbox_backend": "docker",
+      "escalated_to_cloud": false,
+      "retry_count": 0,
+      "ast_catches": 0,
+      "llm_catches": 0,
+      "critic_parse_status": "skipped",
+      "execution_error": null,
+      "train_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\data\\splits\\california_housing_train.csv",
+      "test_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\data\\splits\\california_housing_test.csv",
+      "imputation_strategy": "None",
+      "encoding_strategy": "None",
+      "scaling_strategy": "StandardScaler",
+      "tuning_strategy": "RandomizedSearchCV",
+      "saved_model_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\models\\california_housing_gradient_boosting.pkl",
+      "exported_script_path": "C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\models\\california_housing_gradient_boosting_train.py",
+      "model_metrics": "Best Parameters: {'model__n_estimators': 200, 'model__max_depth': 4, 'model__learning_rate': 0.2}\nTest RMSE: 0.4707\nTest MAE: 0.3133\nTest R2: 0.8310\nTrained model pipeline successfully saved to: /workspace/models/california_housing_gradient_boosting.pkl",
+      "telemetry": {
+        "workload_wall_seconds": 147.474,
+        "tracker_overhead_seconds": 1.846,
+        "stage_seconds": {
+          "eda_and_split": 1.554,
+          "codegen": 21.784,
+          "critic_ast": 0.012,
+          "execution": 124.054
+        },
+        "tokens": {
+          "local_input": 0,
+          "local_output": 0,
+          "local_total": 0,
+          "cloud_input": 1149,
+          "cloud_output": 1293,
+          "cloud_total": 2442,
+          "grand_total": 2442
+        },
+        "local_hardware_energy": {
+          "tracker": "codecarbon_offline",
+          "cpu_ram_measured_wh": 1.30979,
+          "cpu_joules_emi": 3242.3,
+          "ram_joules_model": 1472.94,
+          "gpu_joules_nvml": null,
+          "codecarbon_reported_total_joules": 4715.24,
+          "cpu_avg_watts": 21.91,
+          "gpu_avg_watts_nvml": null,
+          "emissions_g_co2eq_cpu_ram": 0.87773
+        },
+        "gpu_telemetry": {
+          "gpu_detected": true,
+          "gpu_name": "NVIDIA GeForce GTX 1050 Ti",
+          "gpu_power_sensor_supported": false,
+          "gpu_avg_util_pct": 0.06,
+          "gpu_peak_util_pct": 14.0,
+          "gpu_avg_mem_util_pct": 0.01,
+          "util_samples": 292,
+          "gpu_estimated_avg_watts_tdp_model": 5.04,
+          "gpu_estimated_joules_tdp_model": 743.73,
+          "gpu_estimated_wh_tdp_model": 0.20659,
+          "gpu_tdp_model_note": "Estimated (NVML wattage unsupported on NVIDIA GeForce GTX 1050 Ti): idle=5.0W + util% * (75.0W - 5.0W)"
+        },
+        "cloud_api_estimated_energy": {
+          "low_wh": 0.19395,
+          "mid_wh": 0.45255,
+          "high_wh": 0.96975,
+          "mid_joules": 1629.18
+        },
+        "llm_call_count": 1,
+        "llm_calls": [
+          {
+            "role": "coder",
+            "provider": "cloud",
+            "model": "google/gemini-3.7-flash",
+            "latency_sec": 21.784,
+            "input_tokens": 1149,
+            "output_tokens": 1293,
+            "total_tokens": 4347,
+            "cloud_est_wh": {
+              "low_wh": 0.19395,
+              "mid_wh": 0.45255,
+              "high_wh": 0.96975
+            }
+          }
+        ]
+      }
+    }
+  },
+  "controlled_same_script": {
+    "subprocess": {
+      "success": true,
+      "duration_sec": 87.022,
+      "stdout": "Best Parameters: {'model__n_estimators': 200, 'model__max_depth': 4, 'model__learning_rate': 0.2}\nTest RMSE: 0.4707\nTest MAE: 0.3133\nTest R2: 0.8310\nTrained model pipeline successfully saved to: C:\\Users\\Shivachetan Ulavi\\langchain_projects\\SoftwareAndDataAnalysis\\DataScienceAgentV2\\models\\california_housing_gradient_boosting.pkl",
+      "stderr": "",
+      "telemetry": {
+        "workload_wall_seconds": 87.026,
+        "tracker_overhead_seconds": 1.69,
+        "stage_seconds": {
+          "execution": 87.026
+        },
+        "tokens": {
+          "local_input": 0,
+          "local_output": 0,
+          "local_total": 0,
+          "cloud_input": 0,
+          "cloud_output": 0,
+          "cloud_total": 0,
+          "grand_total": 0
+        },
+        "local_hardware_energy": {
+          "tracker": "codecarbon_offline",
+          "cpu_ram_measured_wh": 0.78969,
+          "cpu_joules_emi": 1974.12,
+          "ram_joules_model": 868.77,
+          "gpu_joules_nvml": null,
+          "codecarbon_reported_total_joules": 2842.89,
+          "cpu_avg_watts": 22.23,
+          "gpu_avg_watts_nvml": null,
+          "emissions_g_co2eq_cpu_ram": 0.5292
+        },
+        "gpu_telemetry": {
+          "gpu_detected": true,
+          "gpu_name": "NVIDIA GeForce GTX 1050 Ti",
+          "gpu_power_sensor_supported": false,
+          "gpu_avg_util_pct": 0.05,
+          "gpu_peak_util_pct": 1.0,
+          "gpu_avg_mem_util_pct": 0.0,
+          "util_samples": 171,
+          "gpu_estimated_avg_watts_tdp_model": 5.03,
+          "gpu_estimated_joules_tdp_model": 437.98,
+          "gpu_estimated_wh_tdp_model": 0.12166,
+          "gpu_tdp_model_note": "Estimated (NVML wattage unsupported on NVIDIA GeForce GTX 1050 Ti): idle=5.0W + util% * (75.0W - 5.0W)"
+        },
+        "cloud_api_estimated_energy": {
+          "low_wh": 0,
+          "mid_wh": 0,
+          "high_wh": 0,
+          "mid_joules": 0.0
+        },
+        "llm_call_count": 0,
+        "llm_calls": []
+      }
+    },
+    "docker": {
+      "success": true,
+      "duration_sec": 94.997,
+      "stdout": "Best Parameters: {'model__n_estimators': 200, 'model__max_depth': 4, 'model__learning_rate': 0.2}\nTest RMSE: 0.4707\nTest MAE: 0.3133\nTest R2: 0.8310\nTrained model pipeline successfully saved to: /workspace/models/california_housing_gradient_boosting.pkl",
+      "stderr": "",
+      "telemetry": {
+        "workload_wall_seconds": 95.012,
+        "tracker_overhead_seconds": 1.845,
+        "stage_seconds": {
+          "execution": 95.012
+        },
+        "tokens": {
+          "local_input": 0,
+          "local_output": 0,
+          "local_total": 0,
+          "cloud_input": 0,
+          "cloud_output": 0,
+          "cloud_total": 0,
+          "grand_total": 0
+        },
+        "local_hardware_energy": {
+          "tracker": "codecarbon_offline",
+          "cpu_ram_measured_wh": 0.97636,
+          "cpu_joules_emi": 2565.71,
+          "ram_joules_model": 949.18,
+          "gpu_joules_nvml": null,
+          "codecarbon_reported_total_joules": 3514.9,
+          "cpu_avg_watts": 26.75,
+          "gpu_avg_watts_nvml": null,
+          "emissions_g_co2eq_cpu_ram": 0.65429
+        },
+        "gpu_telemetry": {
+          "gpu_detected": true,
+          "gpu_name": "NVIDIA GeForce GTX 1050 Ti",
+          "gpu_power_sensor_supported": false,
+          "gpu_avg_util_pct": 0.11,
+          "gpu_peak_util_pct": 1.0,
+          "gpu_avg_mem_util_pct": 0.0,
+          "util_samples": 110,
+          "gpu_estimated_avg_watts_tdp_model": 5.08,
+          "gpu_estimated_joules_tdp_model": 482.32,
+          "gpu_estimated_wh_tdp_model": 0.13398,
+          "gpu_tdp_model_note": "Estimated (NVML wattage unsupported on NVIDIA GeForce GTX 1050 Ti): idle=5.0W + util% * (75.0W - 5.0W)"
+        },
+        "cloud_api_estimated_energy": {
+          "low_wh": 0,
+          "mid_wh": 0,
+          "high_wh": 0,
+          "mid_joules": 0.0
+        },
+        "llm_call_count": 0,
+        "llm_calls": []
+      }
+    }
+  }
+}

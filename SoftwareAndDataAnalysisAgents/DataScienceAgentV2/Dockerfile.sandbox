@@ -1,0 +1,30 @@
+FROM python:3.11-slim
+
+# Prevent Python from writing .pyc files and enable unbuffered stdout/stderr
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1
+
+# Minimal system libs required by scikit-learn / scipy
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libgomp1 \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install tabular ML stack + CPU-only PyTorch (keeps image lean for 8 GB RAM hosts)
+RUN pip install --upgrade pip && \
+    pip install \
+    numpy \
+    pandas \
+    scikit-learn \
+    scipy \
+    joblib \
+    matplotlib && \
+    pip install --index-url https://download.pytorch.org/whl/cpu torch
+
+# Create non-root user and least-privilege workspace
+RUN useradd --create-home --shell /bin/bash sandboxuser && \
+    mkdir -p /workspace/data/splits /workspace/models /workspace/scripts && \
+    chown -R sandboxuser:sandboxuser /workspace
+
+USER sandboxuser
+WORKDIR /workspace

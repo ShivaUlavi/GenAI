@@ -1,0 +1,152 @@
+{
+  "Diabetes_Missing_Data.csv": {
+    "best_estimator": "lgbm",
+    "acc": 0.7078,
+    "f1": 0.5714,
+    "auc": 0.8087,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 0.8087,
+    "wall_sec": 30.159,
+    "cpu_ram_joules": 1010.16
+  },
+  "openml_credit_g.csv": {
+    "best_estimator": "lgbm",
+    "acc": 0.7,
+    "f1": 0.7917,
+    "auc": 0.7367,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 0.7367,
+    "wall_sec": 30.458,
+    "cpu_ram_joules": 999.94
+  },
+  "openml_breast_w.csv": {
+    "best_estimator": "extra_tree",
+    "acc": 0.9429,
+    "f1": 0.9149,
+    "auc": 0.9903,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 0.9903,
+    "wall_sec": 30.279,
+    "cpu_ram_joules": 868.28
+  },
+  "openml_wdbc.csv": {
+    "best_estimator": "lgbm",
+    "acc": 0.9737,
+    "f1": 0.963,
+    "auc": 0.995,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 0.995,
+    "wall_sec": 30.318,
+    "cpu_ram_joules": 1015.22
+  },
+  "openml_blood_transfusion.csv": {
+    "best_estimator": "sgd",
+    "acc": 0.76,
+    "f1": 0.0,
+    "auc": 0.7366,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 0.7366,
+    "wall_sec": 30.051,
+    "cpu_ram_joules": 872.91
+  },
+  "openml_ilpd.csv": {
+    "best_estimator": "rf",
+    "acc": 0.6667,
+    "f1": 0.0488,
+    "auc": 0.6928,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 0.6928,
+    "wall_sec": 30.09,
+    "cpu_ram_joules": 845.3
+  },
+  "openml_qsar_biodeg.csv": {
+    "best_estimator": "lgbm",
+    "acc": 0.8626,
+    "f1": 0.7883,
+    "auc": 0.9211,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 0.9211,
+    "wall_sec": 30.638,
+    "cpu_ram_joules": 983.22
+  },
+  "openml_tic_tac_toe.csv": {
+    "best_estimator": "lgbm",
+    "acc": 1.0,
+    "f1": 1.0,
+    "auc": 1.0,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 1.0,
+    "wall_sec": 30.294,
+    "cpu_ram_joules": 1398.16
+  },
+  "openml_banknote.csv": {
+    "best_estimator": "xgboost",
+    "acc": 1.0,
+    "f1": 1.0,
+    "auc": 1.0,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 1.0,
+    "wall_sec": 30.444,
+    "cpu_ram_joules": 991.11
+  },
+  "openml_credit_approval.csv": {
+    "best_estimator": "xgboost",
+    "acc": 0.9058,
+    "f1": 0.8926,
+    "auc": 0.9667,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 0.9667,
+    "wall_sec": 30.193,
+    "cpu_ram_joules": 968.0
+  },
+  "openml_spambase.csv": {
+    "best_estimator": "lgbm",
+    "acc": 0.9446,
+    "f1": 0.93,
+    "auc": 0.987,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 0.987,
+    "wall_sec": 30.4,
+    "cpu_ram_joules": 1287.12
+  },
+  "openml_vehicle.csv": {
+    "best_estimator": "lgbm",
+    "acc": 0.7882,
+    "f1": 0.7882,
+    "auc": 0.9374,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 0.9374,
+    "wall_sec": 30.293,
+    "cpu_ram_joules": 1307.73
+  },
+  "openml_cmc.csv": {
+    "best_estimator": "xgboost",
+    "acc": 0.5864,
+    "f1": 0.5776,
+    "auc": 0.7569,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 0.7569,
+    "wall_sec": 30.204,
+    "cpu_ram_joules": 954.89
+  },
+  "openml_steel_plates.csv": {
+    "best_estimator": "lgbm",
+    "acc": 0.7969,
+    "f1": 0.7978,
+    "auc": 0.9432,
+    "primary_metric_name": "ROC-AUC",
+    "primary_score": 0.9432,
+    "wall_sec": 30.288,
+    "cpu_ram_joules": 1018.16
+  },
+  "california_housing.csv": {
+    "best_estimator": "xgboost",
+    "rmse": 0.441,
+    "mae": 0.293,
+    "r2": 0.8516,
+    "primary_metric_name": "R2",
+    "primary_score": 0.8516,
+    "wall_sec": 33.415,
+    "cpu_ram_joules": 1159.97
+  }
+}

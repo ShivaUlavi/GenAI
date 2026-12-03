@@ -1,0 +1,23 @@
+# Secrets & local environment
+.env
+.env.*
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Large generated artifacts & local splits (reproducible via scripts)
+data/splits/
+models/*.pkl
+models/*.pt
+plots/
+results/v2_*.json
+results/emissions*.csv
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
